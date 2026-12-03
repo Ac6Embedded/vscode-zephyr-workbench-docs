@@ -13,17 +13,18 @@ To open it, go to the **Host tools** view in the Workbench for Zephyr sidebar an
 When your installation is older than the version required by the extension, the sidebar entry reads **Host Tools Manager ⚠️ Needs update**. Open the manager and click **Reinstall host tools** to update.
 :::
 
-## Zinstaller
+## Summary
 
-Zinstaller is the installer that sets up the host tools. The portable tools live in the `.zinstaller` folder of your home directory. The summary at the top of the page shows:
+The portable tools live in the `.zephyr-workbench` folder of your home directory. Host tools installed by an earlier version stay in a `.zinstaller` folder until you reinstall them. The summary at the top of the page shows:
 
-- **Installed**: the Zinstaller version currently installed.
+- **Installed**: the version of the installer that installed the host tools.
 - **Minimum Required**: the minimum version required by the extension.
 - **Status**: **Up to date**, or **Needs update, Reinstall Host Tools** when a reinstall is needed.
+- **Folder**: the host tools folder in use.
 
 ## Actions
 
-- **Reinstall host tools**: reinstalls all the host tools. A confirmation dialog appears with two choices: **Reinstall** runs the full reinstall, **Advanced** opens the [Advanced Host Tools Installation](advanced-host-tools.md) page instead.
+- **Reinstall host tools**: reinstalls all the host tools in the `.zephyr-workbench` folder. An older `.zinstaller` folder is left as it is. A confirmation dialog appears with two choices: **Reinstall** runs the full reinstall, **Advanced** opens the [Advanced Host Tools Installation](advanced-host-tools.md) page instead.
 - **Verify host tools**: checks that the installed tools are present and match the expected versions.
 - **Reinstall global venv**: recreates the global Python virtual environment used by Workbench.
 - **Advanced installation**: opens the [Advanced Host Tools Installation](advanced-host-tools.md) page to install or repair individual tools.
@@ -42,7 +43,7 @@ Versions are checked in the background when the page opens, so the Version colum
 
 Each tool has a **Source** setting with two options:
 
-- **Zinstaller**: use the version installed by Workbench for Zephyr.
+- **Workbench**: use the version installed by Workbench for Zephyr.
 - **System**: use the version found on your system.
 
 When you change the source, a confirmation appears. Click **Switch** to apply, or **Cancel** to keep the current source. Versions are re-checked after switching.
@@ -71,5 +72,7 @@ This section lets you view and edit global environment variables.
 - Expand an entry to see its **Current Path**, then use **Edit** to update it or **Remove** to delete it.
 
 :::note
-Uninstalling host tools from this page is not supported yet. To remove everything, delete the `.zinstaller` folder in your home directory.
+Uninstalling host tools from this page is not supported yet. To remove everything, delete the `.zephyr-workbench` folder in your home directory, which also holds the MCP and Devicetree Manager data.
+
+Once the host tools are reinstalled, an older `.zinstaller` folder is no longer used and can be deleted. Before deleting it, recreate the dedicated venvs of your west workspaces on Windows (they run on its Python), and do a pristine build of older build folders.
 :::

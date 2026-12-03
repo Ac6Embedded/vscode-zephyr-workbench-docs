@@ -47,7 +47,7 @@ The installation takes several minutes and runs in a terminal. A progress notifi
 
 What gets installed depends on your OS:
 
-- **Windows**: portable versions of Python, CMake, Ninja, gperf, Device Tree Compiler, Git, and wget, all placed in the `.zinstaller` folder.
+- **Windows**: portable versions of Python, CMake, Ninja, gperf, Device Tree Compiler, Git, and wget, all placed in the `.zephyr-workbench` folder.
 - **Linux**: Python (portable AppImage), CMake, and Ninja are direct downloads. The remaining dependencies (git, gperf, dtc, gcc, make, ccache, dfu-util, wget, xz, file, SDL2, hidapi, libmagic, unzip, python3 support packages) are installed with your distribution's package manager. You will be asked for your sudo password.
 - **macOS**: everything installs through Homebrew: Python, CMake, Ninja, gperf, Device Tree Compiler, Git, plus utilities (ccache, libmagic, wget, yq, xz, dfu-util, libftdi, hidapi).
 
@@ -58,9 +58,9 @@ Prefer to skip tools you already have, pick which Python is used, or repair a si
 :::
 
 :::note
-The portable tools are installed under `$USERDIR/.zinstaller`, or under `$VSCODE_PORTABLE/.zinstaller` if you are using VS Code in [portable mode](https://code.visualstudio.com/docs/editor/portable/).
+The portable tools are installed under `$USERDIR/.zephyr-workbench`, or under `$VSCODE_PORTABLE/.zephyr-workbench` if you are using VS Code in [portable mode](https://code.visualstudio.com/docs/editor/portable/). Earlier versions installed them in a `.zinstaller` folder: it keeps being used until you reinstall the host tools, then it can be deleted (see the [Host Tools Manager](host-tools-manager.md)).
 
-Uninstalling Workbench for Zephyr does not uninstall the host tools. You can manually delete the `.zinstaller` folder.
+Uninstalling Workbench for Zephyr does not uninstall the host tools. You can manually delete the `.zephyr-workbench` folder, which also holds the MCP and Devicetree Manager data.
 :::
 
 ## After the installation

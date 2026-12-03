@@ -35,7 +35,7 @@ In portable mode:
 
 - Extensions are stored in `data/extensions` (`code-portable-data/extensions` on macOS)
 - User settings are stored in `data/user-data` (`code-portable-data/user-data` on macOS)
-- Workbench for Zephyr installs all tools into `data/.zinstaller` (`code-portable-data/.zinstaller` on macOS)
+- Workbench for Zephyr installs all tools into `data/.zephyr-workbench` (`code-portable-data/.zephyr-workbench` on macOS)
 - Nothing is written to system locations
 
 ---

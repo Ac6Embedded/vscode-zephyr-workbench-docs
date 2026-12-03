@@ -34,16 +34,16 @@ This issue typically occurs because both extensions attempt to manage CMake buil
 When running Workbench for Zephyr import workspace or build, you may encounter the following error message:
 
 ```
-. : File C:\Users\MyUser\.zinstaller\env.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies at https://go.microsoft.com/fwlink/?LinkID=135170.
+. : File C:\Users\MyUser\.zephyr-workbench\env.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies at https://go.microsoft.com/fwlink/?LinkID=135170.
 At line:1 char:3
-+ . $env:VSCODE_PORTABLE\.zinstaller\env.ps1 > $null 2>&1 ; west update
++ . $env:VSCODE_PORTABLE\.zephyr-workbench\env.ps1 > $null 2>&1 ; west update
 +   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : SecurityError: (:) [], PSSecurityException
     + FullyQualifiedErrorId : UnauthorizedAccess
 
 west : The term 'west' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
 At line:1 char:59
-+ . $env:VSCODE_PORTABLE\.zinstaller\env.ps1 > $null 2>&1 ; west update
++ . $env:VSCODE_PORTABLE\.zephyr-workbench\env.ps1 > $null 2>&1 ; west update
 +                                                           ~~~~
     + CategoryInfo          : ObjectNotFound: (west:String) [], CommandNotFoundException
     + FullyQualifiedErrorId : CommandNotFoundException
@@ -74,14 +74,14 @@ Add the following configuration to your VS Code **`settings.json`** file:
 ```json
 "terminal.integrated.profiles.windows": {
     "Git Bash": {
-        "path": "C:\\Users\\xxxMyUserxxx\\.zinstaller\\tools\\git\\bin\\bash.exe",
+        "path": "C:\\Users\\xxxMyUserxxx\\.zephyr-workbench\\tools\\git\\bin\\bash.exe",
         "args": ["--login", "-i"]
     }
 },
 "terminal.integrated.defaultProfile.windows": "Git Bash"
 ```
 Default Location of **`settings.json`**: `%APPDATA%\Code\User\settings.json`
-Replace `xxxMyUserxxx` with your actual Windows username.  
+Replace `xxxMyUserxxx` with your actual Windows username. With host tools installed by an earlier version, and not reinstalled since, the folder is `.zinstaller`.  
 After saving the configuration, it will now start in **Git Bash** instead of PowerShell.
 Note: this feature is still under development, expect some features to not work perfectly
 

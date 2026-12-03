@@ -19,7 +19,7 @@ Python and the global virtual environment are always installed, even when every 
 Choose where Python comes from:
 
 - The default source depends on your OS:
-  - Windows: **Zinstaller**, a portable Python downloaded automatically.
+  - Windows: **Portable Python**, downloaded automatically.
   - Linux: **Portable AppImage**, downloaded automatically, no sudo needed.
   - macOS: **Homebrew**, the `python@3.13` formula installed with brew.
 - **System (detected from PATH)**: use the Python already installed on your machine.
