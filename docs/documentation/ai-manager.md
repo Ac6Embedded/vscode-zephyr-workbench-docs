@@ -48,7 +48,7 @@ The AI Manager has three pages:
 
 - **Zephyr Workbench MCP**: connect your agents to Workbench for Zephyr, choose their permissions and find example requests.
 - **Zephyr Project MCP**: connect your agents to the Zephyr Project's documentation server.
-- **Third-party skills**: Zephyr agent skill collections written by others.
+- **Third party**: the MCP servers of chip vendors and the Zephyr agent skill collections, written by others.
 
 ## Connect an agent
 
@@ -181,11 +181,14 @@ Connecting works as on the first page. The differences:
 
 "Data sources", under "Server", lists what the server answers from and how often each source is refreshed. "Manual setup" gives the configuration for any other MCP client.
 
-## Third-party skills
+## Third party
 
-The "Third-party skills" page lists Zephyr skill collections for AI agents, written by others. "Open" opens the collection's page, and "How to install" gives the commands to copy. Read a skill before you rely on it.
+The "Third party" page lists what others wrote for AI agents. Check it before you rely on it.
 
-![Third-party skills](/img/zw/ai-manager/ai-manager-skills.png)
+- **MCP**: the MCP servers of Silicon Labs, STMicroelectronics, Renesas, Infineon, Nordic Semiconductor, Espressif, Microchip, NXP and Analog Devices. "Open" opens the vendor's page about its server, and "How to connect" gives the setup to copy, where the vendor confirms it.
+- **Skills**: Zephyr skill collections for AI agents. "Open" opens the collection's page, and "How to install" gives the commands to copy.
+
+![Third party](/img/zw/ai-manager/ai-manager-third-party.png)
 
 ## Troubleshooting
 

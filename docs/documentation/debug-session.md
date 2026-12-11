@@ -75,6 +75,10 @@ The debug server connects GDB to your board. In Zephyr, it is also called the *r
 - With OpenOCD, a "Default:" line shows which OpenOCD variant is used and its detected path. Click "Change" to select another variant from the Install Runners page.
 - "Additional arguments:" (optional): extra options passed to the debug server.
 
+:::note
+With OpenOCD, the board's own config comes from the build (usually the board's `support/openocd.cfg`). A `--config <file>` in "Additional arguments" replaces it, as with plain `west debugserver`. To keep the board's config and add a file of your own, also add `--config openocd.cfg`, or load your file with `--cmd-pre-init "source {<file>}"`.
+:::
+
 :::tip
 To list the options a runner accepts, run this in a terminal:
 ```bash

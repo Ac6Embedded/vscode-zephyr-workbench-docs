@@ -65,7 +65,7 @@ Right-click on the application:
   - **Gui Config**: see [Gui Config](configuration/guiconfig.md).
   - **Menuconfig**: see [Menuconfig](configuration/menuconfig.md).
   - **Harden config**: see [Harden Config](configuration/hardenconfig.md).
-  - **Sysbuild** submenu: **Enable** or **Disable** sysbuild. See [Sysbuild](configuration/sysbuild.md).
+  - **Sysbuild** submenu, labelled with the current state ("Sysbuild [enabled]" or "Sysbuild [disabled]"): **Enable** or **Disable** sysbuild. See [Sysbuild](configuration/sysbuild.md).
 - **Analysis** submenu:
   - **Workbench Dashboard**: see [Workbench Dashboard](analysis/workbench-dashboard.md).
   - **West Dashboard**: see [West Dashboard](analysis/west-dashboard.md).
