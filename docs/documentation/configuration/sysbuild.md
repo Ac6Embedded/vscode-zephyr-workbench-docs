@@ -4,7 +4,9 @@ sidebar_position: 8
 
 # Sysbuild
 
-To enable or disable Sysbuild for your application, right-click on the application > Configure > Sysbuild > Enable (or Disable).
+To enable or disable Sysbuild for your application, right-click on the application > Configure > Sysbuild > Enable (or Disable). The submenu shows the current state, "Sysbuild [enabled]" or "Sysbuild [disabled]", and a check marks it.
+
+In the Applications view, a build configuration with Sysbuild enabled shows `[sysbuild]` after its name. An application shows it when its active configuration has Sysbuild enabled.
 
 ![Enable or Disable Sysbuild](/img/zw/configuration/zw_enable_disable_sysbuild.png)
 
