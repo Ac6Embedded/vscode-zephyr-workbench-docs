@@ -188,7 +188,7 @@ The "Third party" page lists what others wrote for AI agents. Check it before yo
 - **MCP**: the MCP servers of Silicon Labs, STMicroelectronics, Renesas, Infineon, Nordic Semiconductor, Espressif, Microchip, NXP and Analog Devices. "Open" opens the vendor's page about its server, and "How to connect" gives the setup to copy, where the vendor confirms it.
 - **Skills**: Zephyr skill collections for AI agents. "Open" opens the collection's page, and "How to install" gives the commands to copy.
 
-![Third party](/img/zw/ai-manager/ai-manager-skills.png)
+![Third party](/img/zw/ai-manager/ai-manager-third-party.png)
 
 ## Troubleshooting
 
